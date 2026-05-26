@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+streamlit
+langchain
+chromadb
+sentence-transformers
+pypdf
+python-dotenv
+google-generativeai
+Pillow
+opencv-python
+requests
+pydantic
+pydantic-settings
+python-multipart
