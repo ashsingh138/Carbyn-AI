@@ -212,6 +212,7 @@ Run entire application using Docker:
 
 ```bash
 docker-compose up --build
+```
 # Example Queries
 
 ## Text Queries
